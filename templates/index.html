@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Responsive Cosmetic website Design </title>
+<!-- font link-->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<!-- custom css file link-->
+<link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<!-- header section start page-->
+<section id="header" class="header">
+<a href="#" class="logo"><i class="fas fa-female"></i> cosmetics</a>
+<nav class="navbar">
+<a href="#home">home</a>
+<a href="#about">about</a>
+<a href="#shop">shop</a>
+<a href="#gallery">gallery</a>
+<a href="#message">message</a>
+</nav>
+<div class="icons">
+<div id="menu-btn" class="fas fa-bars"></div>
+</div>
+</section>
+<!-- header section ends-->
+<!-- home section starts-->
+<section class="home" id="home">
+<div class="slide active"
+style="background:url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeIw-ArzmfrPJgK_fOdWmZUJe4733rF47Ldk4i3taCofrN41A_aCqc_eQB-fMQnwiFwQGhOcEe2ufFQGg5qSTQ8d8eXzq03ssdEcL2T7Do8jmBKqDHJjFFiQgKKXArfY3EaqWHcEPiCt4AT6sc5HvE3wzc4KJX2GnOzgrn2vwWYAtiNAbcaBn6Xm0k/w320-h165/home-bg-3.jpg) no-repeat; 
+background-size:cover;
+background-position: center;">
+<div class="content">
+<span>Glow <br> Lab</span>
+<h3>"Unlock Your Beauty Potential With Our Luxurious, High-Quality Products Designed
+To Enhance Your Natural Glow. <br>Whether You're Getting Ready For A Special
+Occasion Or Just Want To Feel Fabulous Every Day, ForEver BeauTiful Has You
+Covered."</h3>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="slide"
+style="background:url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzYyL6yhgURj-W25cRa5QTdIzkpwBmVe8ZJmx7UTyWA1gJBUkNCLIbVzht5bmgfGMuqsl0fo6hqTcqkz7fwHpATf2dx-Vj9AiPLz4oB-Kq6HzIUdj7WyPb6dd37wmI-euyrKq7lqApcHNz9B5_4n8iWHPAkpVL-LolreVr1Vd5_IbJvs2_pr-Me7JV/w320-h171/home-bg-2.jpg) no-repeat; 
+background-size:cover;
+background-position: center;">
+<div class="content">
+<span>forever <br> beautiful</span>
+<h3>"Unlock Your Beauty Potential With Our Luxurious, High-Quality Products Designed
+To Enhance Your Natural Glow. <br>Whether You're Getting Ready For A Special
+Occasion Or Just Want To Feel Fabulous Every Day, ForEver BeauTiful Has You
+Covered."</h3>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="slide"
+style="background:url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeIw-ArzmfrPJgK_fOdWmZUJe4733rF47Ldk4i3taCofrN41A_aCqc_eQB-fMQnwiFwQGhOcEe2ufFQGg5qSTQ8d8eXzq03ssdEcL2T7Do8jmBKqDHJjFFiQgKKXArfY3EaqWHcEPiCt4AT6sc5HvE3wzc4KJX2GnOzgrn2vwWYAtiNAbcaBn6Xm0k/w320-h165/home-bg-3.jpg) no-repeat; 
+background-size:cover;
+background-position: center;">
+<div class="content">
+<span>forever <br> beautiful</span>
+<h3>"Unlock Your Beauty Potential With Our Luxurious, High-Quality Products Designed
+To Enhance Your Natural Glow. <br>Whether You're Getting Ready For A Special
+Occasion Or Just Want To Feel Fabulous Every Day, ForEver BeauTiful Has You
+Covered."</h3>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div id="next-slide" onclick="next()" class="fas fa-angle-right"></div>
+<div id="prev-slide" onclick="prev()" class="fas fa-angle-left"></div>
+</section>
+<!-- home section ends-->
+<!-- category section starts-->
+<section class="category">
+<div class="box-container">
+<a href="#" class="box">
+<img decoding="async" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTMWHSEKFWtM4BEwDGr14ZU0g4HACESudaBJuJ6Is7_FVjaqIPF_TUdD_636zbr_BeTlcKCEKRawk5akkP3mFA5-0R1YBcxiX1-cQitzL58PGPFhCj_jpNnMG9EDV6KwtlMMBby_rpc5TtqvHnTv0k3MnBo_s0RHA7Sct2tWhlKXb0GV7G0XlbtHUn/s16000/category-1.png">
+<h3>Skincare</h3>
+</a>
+<a href="#" class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWTAuKl4rKkaWHo2ZvGflHixxwKxdy-9XpsbY4MvtSQSmnjl0eDuN5zije4t-5DH_9ahkR12hsX9Vc1MiTtbd6OYyKKu0vtOXDyZMtRYK7LtPeCnVbB77zhj9408c0hm1g-lcyGfMkGC2rTqWLwzxjJhuWnB7VVyzLa_DPbrnDpu9bpjaSVOh1Ywey/s16000/category-2.png">
+<h3>lips</h3>
+</a>
+<a href="#" class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFFF7kbfUcGOSsdtcQX_WRgpAxRr7vlTkd4Y2b4oflqK8F2QzGH845xMA78xg9ke7j1gdRXmltnGMBOI90GJd1dT-AEN6zEn_926p2f9oBZ___PSd1PQW3vycD9UHEL9XI7h-IhViN08n7NCk4Dwwx6EGSulL5AbAK-QYKE0NYJ8R7T281l_6YZ/s16000/category-3.png">
+<h3>hair</h3>
+</a>
+<a href="#" class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhl2toF4QA6PcgWg5Bh2_bu1h2gGOuGOQMexmi_HqPk0gp7sNEYH152mtGPeLmJZBOY2ox5H4dSlOQyv_OLXser2P6wgxIZHorTjGNqB7IBwyvbXcqoGXQeMWdN9Deuie26VPAMXJoJIHHuG3QZjchhHRBHsNqW
+ONP1RItxTSs-IeWxXvgVxHi3OA6o/s16000/category-4.png">
+<h3>eye</h3>
+</a>
+<a href="#" class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuFTIy5KMQFvY3oTJv0bpiEFtENXTO67RlRVMc0gURL5Sv613opJGKc35pq4anB__ozPhvb3A7-Zn04XTk7TT7xg_OLvywizXt_4PsUEh9y1ttGtLvrEHJn_4U0y_9iBXL0_LWNUj_FYOitvOanOvqDhvKmcoLq4vKQxiI4er7KE-uRaQYpQtPDDrF/s16000/category-5.png">
+<h3>makeup</h3>
+</a>
+<a href="#" class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj43d6DaDsETCmoLdd0WujfZZsMKF4oo-t5q4MMesdjdSjgFIUsZWx6LTiCrvKIuQ2VnW2-2LZGJ42PqjgyrOkkySuSN0IoPR8X0DIp_MCkzx-lL4yWw7Dsyg7wBFQBlPnUGhlMK6o43o5_E_KDkwooBhzM-3CmGsRXHrRhbWTItV-OPMwfitc7fer/s16000/category-6.png">
+<h3>fragrance</h3>
+</a>
+</div>
+</section>
+<!-- category section ends-->
+<!-- about section starts-->
+<section class="about" id="about">
+<div class="img">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDAjvUTEbZTx4ZApjWFLqzo-_UuXhOGAlgOvniCq-5l1ynqkVHvvVJWd4D46grXHAVNabRSgtIA6kRJp3fUgVkObSIVsj0jd-CxAUCzOnbrXJ2_eWGfQZMt02O1yoaKgaNhO9iBD9bRhCc-m_g0-ezSiAe2m2J3niaCxCsMSA9kXm9YL-ikE78Y3aG/w320h320/about-img.jpg" alt="">
+</div>
+<div class="content">
+<div class="box">
+<h3>About <span>Us...</span></h3>
+<p> offers a curated selection of premium cosmetics, skincare essentials, and
+beauty tools from top brands around the world. Whether you're looking for the latest
+makeup trends, tried-and-true skincare favorites, or eco-friendly beauty options, we've got
+you covered.</p>
+<a href="#" class="btn">read more</a>
+</div>
+<div class="icons-container">
+<div class="icons">
+<i class="fas fa-address-card"></i>
+<p>address card</p>
+</div>
+<div class="icons">
+<i class="fas fa-award"></i>
+<p>award cards</p>
+</div>
+<div class="icons">
+<i class="fas fa-gift"></i>
+<p>gift cards</p>
+</div>
+</div>
+</div>
+</section>
+<!-- about section ends-->
+<!-- shop section starts-->
+<section class="shop" id="shop">
+<h1 class="heading">our <span>shop</span></h1>
+<div class="box-container">
+<div class="box">
+<div class="img">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieDKDQgGNBxbBJkTaZLzLKu848rQ7B63yV1VRiXq5eKgRk7D2l2Cmq0dBbynSt_9iFaYQtzsvylABsgg2QjRT0JgnT8dLgRaprzb-ZvdhzmwlBR1EDt0o7qCYepK2oHn1K0sOdSJTrvhorXUYr2AHdI6Tksdd8dLwpvdF5wTLpo-GeouT8UBbKcK/w320-h320/product-1.jpg">
+<div class="icons">
+<a href="#" class="fas fa-eye"></a>
+<a href="#" class="fas fa-heart"></a>
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+<div class="content">
+<h3>airbrush matte</h3>
+<img src="matte.jpg" alt="image description">
+<div class="price">$40-<span>$200.99</span></div>
+<a href="#" class="btn">add to cart</a>
+</div>
+</div>
+<div class="box">
+<div class="img">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTBrzF6QvY2ec0p82_MRuJvVRvmAXjWBTjxckwSBLfiQ_CyJMp2zajMOnfgoyLuneRYttpYp0Fxrdf79-inrHcjb9QJdOEg3e5cOTcSqBiArQMOicZtIwDDgjD7LTXQYkW4UYgd0cuF9zIix9xRKbqIHNxYI6B9yBEYxQSHsFbD4iDmRRKqA5BoDyZ/w320-h320/product-2.jpeg">
+<div class="icons">
+<a href="#" class="fas fa-eye"></a>
+<a href="#" class="fas fa-heart"></a>
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+<div class="content">
+<h3>lactic acid treatment</h3>
+<div class="price">$40-<span>$200.99</span></div>
+<a href="#" class="btn">add to cart</a>
+</div>
+</div>
+<div class="box">
+<div class="img">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhklBibN-deE1GPRHnU_MHCLoO8f1SskTkj-kQHkOxeD0M9cZUgSZTEbb7Q4PAz35p25mlEwzeU9zOeY63r7G8rxWECM16ZoWha078sB2oXQXKIFXnyXl3ps2w8s5mpDBYOd4agqiDd-ao_01n5cQu7I60fgc9hBasm5Ae8kEkQibfjimIuBqVSODF/w320-h320/product-3.jpg">
+<div class="icons">
+<a href="#" class="fas fa-eye"></a>
+<a href="#" class="fas fa-heart"></a>
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+<div class="content">
+<h3>midnight must</h3>
+<img src="must.jpg" alt="image description">
+<div class="price">$40-<span>$200.99</span></div>
+<a href="#" class="btn">add to cart</a>
+</div>
+</div>
+<div class="box">
+<div class="img">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjT7JRh8fuuFjrYP4r_5fBHDrGY-bF0NZE4rPYDlTkjwr_4vXypcXxQeSe7nf67R577ZSh4o-VpKBNpsA5gdaZRiICZvAvMhWhdiJTVmh1AR8gQ1vMwnJ17E0FZHbNPxqofOdEVLN-5Z3doCkWyjGjZVEMxVGT8aGi7RBztmeNICXH_ENUcjEhRRQpj/w320-h320/product-4.jpg">
+<div class="icons">
+<a href="#" class="fas fa-eye"></a>
+<a href="#" class="fas fa-heart"></a>
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+<div class="content">
+<h3>face & body foundation</h3>
+<div class="price">$40-<span>$200.99</span></div>
+<a href="#" class="btn">add to cart</a>
+</div>
+</div>
+<div class="box">
+<div class="img">
+
+<img decoding="async" 
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizvrCYVG-JWtvIzKjKSSSgfQTSqCvsDPnF-sXLQXwx770JOGpGjKmID3VNBGtq17AomcsuC3790dy3eK6YC1oGT1wZdgXMDVkQdET86lYzXFSBoMb82TaRKOSW8TAmvKCwGUqE-u2KgVt6wpQLiTR-k5wIa8QRfAsnRn52NsB3mJ7JFCFfAJWbHsK1/w320-h320/product-5.jpeg">
+<div class="icons">
+<a href="#" class="fas fa-eye"></a>
+<a href="#" class="fas fa-heart"></a>
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+<div class="content">
+<h3>eyeliner pack</h3>
+<div class="price">$40-<span>$200.99</span></div>
+<a href="#" class="btn">add to cart</a>
+</div>
+</div>
+<div class="box">
+<div class="img">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7tc08tjMIa5MASbbwjzGrnVxleUyZPkJ486zLEzbz4Rio20gQRQ2-pxjd4hZqrYgzwazkgtiSSI5D9OU3X1AAHL6Vc-aQgW6iPDf1n8hTvx1X7yESYQcNATQ6D2Shx2VTdxmH7Qhvt4ppC_4CSRzJoBHTIRY6qQJyfZvWE7kgvziNTH7YnLEqOP49/w320h320/product-6.jpg">
+<div class="icons">
+<a href="#" class="fas fa-eye"></a>
+<a href="#" class="fas fa-heart"></a>
+<a href="#" class="fas fa-share"></a>
+</div>
+</div>
+<div class="content">
+<h3>moisture balam</h3>
+<div class="price">$40-<span>$200.99</span></div>
+<a href="#" class="btn">add to cart</a>
+</div>
+</div>
+</div>
+</section>
+<!-- shop section ends-->
+<!-- banner section starts-->
+<section class="banner">
+<div class="content">
+<span>special <span>offer</span></span>
+<h3>upto 50% off</h3>
+<p> "Enjoy 50% off on all your favorite cosmetics and skincare products. Shop now and treat
+yourself to premium beauty at half the price."</p>
+<a href="#" class="btn">shop now</a>
+</div>
+</section>
+<!-- banner section ends-->
+<!-- gallery section starts-->
+<section class="gallery" id="gallery">
+<h1 class="heading">our <span>gallery</span></h1>
+<div class="box-container">
+<div class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJ8W8TR1WOcha0lOEkGbVwoYYbTtonSbPb_TUlhU5bmsLQ2I0HFD-Rs5LOqI8w65bMWdCC3l-MIYjCE5HjmHySFQGpNsvrZz3N2k4jV37loO1HZtN9297Ag0Xso7RpcHis1b1H-PzstCOmCZ0wLcR8Dr4miqElSdrBJnyM6uz3twEtJwbxiHFJ1R87/w320-h194/gallery-img-1.jpeg">
+<div class="content">
+<h3>face</h3>
+<p>Discover radiant skin</p>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOh2uwqOg5DZMYis5_gpverK0WxJxdrOT-l9yO1B_a2OLN7BRWO9z9ldBBCNzn_iREp5D7hc76ZLgg6wSF3fXvJtkRLwiYPUS2sRvfXB89dpobvsfSf6j5Bkf8mIhvLXre0ooi5fnW7Xw1_bCWooYZkiyjGoH4_7fVZ66066TEe7Q4Jrp6LKFOjBd/w320-h194/gallery-img-2.jpeg">
+<div class="content">
+<h3>eyes</h3>
+<img src="eye.jpg" alt="image description">
+<p> Enhance your gaze</p>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizLjxrmgKTCqRYr-iboU8ivhn5zK1oGmNpR74snt_aUheGwdtYSbExK4a8xLkfKeMsyR9PGbAiC4z_lV2npXwgTOOFCkvL6Kc9GhrRnN5pwq22ncMD6D0LZxQWIXl18YR5uot6GjztnAfxNpnSAETqs2JrWjKNqfcas7Fibequq7J3W4oumtobWDgy/w320-h194/gallery-img-3.jpeg">
+<div class="content">
+<h3>lips</h3>
+<p>Achieve the perfect pout</p>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRq1CRVKmf0kr4Q7mQZQrlFrgSmb7i1B7U36WddIHp47G5FPif-96E-mH1YSNj5DVL2WcPHZKvYWGnSyrCO8LVns7OBZM_xUhCVyS_1RMV6tFW70lPan8Ga_rKiEYc1USpqKsS4sE05PMLr6mVOmemsGG61kMZtViY3UFsrks2aWxMYCu6v0bSPpFQ/w320-h194/gallery-img-4.jpeg">
+<div class="content">
+<h3>hairs</h3>
+<p>Nourish and style your hair</p>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgondazgMVbKJ0lT-yJl8X-ZXUKI9YnzDCxkOam6yrIbDccNTs6fM23P79zlur7LM3IsXq0ppJ56DURk73niVHDTuL86KKMcYPVSVh2OkEi3plauQ8wcBxDDrry919T1f_xvz9KjFkGWiWqUBDYrERq_epT2HHw_Kv3Amzc3g7r6858wFVL7jHeeD-Y/w320-h183/gallery-img-5.jpeg">
+<div class="content">
+<h3>make up</h3>
+<p>Unleash your creativity</p>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+<div class="box">
+<img decoding="async"
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNiZOT85XZqP8LhPhlr_w4k1ao9hjwIDPwJ1-KDeR4U9zCbtb39VH0UPy-9KsVWr-Vz9HiMjuTED9M8vyfbDKQ5YntjxzWHWztZpQouxFG5MwcfDevOvBdfMtumiA7uORILcZ36TrZUB-HL9YVHBJqm70towOSuN_ahy6ZvZ4MXiitOTlXRlbmPMZ9/w320h183/gallery-img-6.jpeg">
+<div class="content">
+<h3>skin care</h3>
+<p>Revitalize your skin</p>
+<a href="#" class="btn">read more</a>
+</div>
+</div>
+</div>
+</section>
+<!-- gallery section ends-->
+<!-- message section starts-->
+<section class="message" id="message">
+  {% if success %}
+    <div style="background:#28a745; color:white; padding:15px; text-align:center; margin-bottom:10px; font-size:18px;">
+        Submitted Successfully!
+    </div>
+    {% endif %}
+<form action="/Save" method="POST">
+<h3>get in <span>touch</span></h3>
+<input type="text" placeholder="full name" class="box" name="t1">
+<input type="email" placeholder="email" class="box" name="t2">
+<input type="number" placeholder="phone" class="box" name="t3">
+<textarea placeholder="message" class="box" name="t4" cols="30" rows="10"></textarea>
+<input type="Address" placeholder="Address" class="box" name="t5">
+<input type="submit" value="Save" class="btn" name="b1">
+</form>
+</section>
+<!-- message section ends-->
+
+<!-- footer section starts-->
+<section class="footer">
+<div class="box-container">
+<div class="box">
+<h3>quick links</h3>
+<a class="link" href="#home"> <i class="fas fa-angle-right"></i> home</a>
+<a class="link" href="#about"> <i class="fas fa-angle-right"></i> about</a>
+<a class="link" href="#shop"> <i class="fas fa-angle-right"></i> shop</a>
+<a class="link" href="#gallery"> <i class="fas fa-angle-right"></i> gallery</a>
+<a class="link" href="#message"> <i class="fas fa-angle-right"></i> message</a>
+<a class="link" href="#blogs"> <i class="fas fa-angle-right"></i> blogs</a>
+</div>
+<div class="box">
+<h3>extra links</h3>
+<a class="link" href="#"> <i class="fas fa-angle-right"></i> my favorite </a>
+<a class="link" href="#"> <i class="fas fa-angle-right"></i> my order </a>
+<a class="link" href="#"> <i class="fas fa-angle-right"></i> my wishlist </a>
+<a class="link" href="#"> <i class="fas fa-angle-right"></i> private policy </a>
+<a class="link" href="#"> <i class="fas fa-angle-right"></i> terms of use </a>
+</div>
+<div class="box">
+<h3>contact info</h3>
+<a class="link" href="#"> <i class="fas fa-phone"></i> +123-456-7890 </a>
+<a class="link" href="#"> <i class="fas fa-phone"></i> +111-222-3333 </a>
+<a class="link" href="#"> <i class="fas fa-envelope"></i> cosmetic20@gmail.com </a>
+<a class="link" href="#"> <i class="fas fa-map"></i> mumbai, india- 401203 </a>
+<div class="share">
+<a href="#" class="fab fa-facebook-f"></a>
+<a href="#" class="fab fa-twitter"></a>
+<a href="#" class="fab fa-instagram"></a>
+<a href="#" class="fab fa-linkedin"></a>
+</div>
+</div>
+<div class="box">
+<h3>newsletter</h3>
+<p>subscribe for latest updates</p>
+<form action="">
+<input type="our email" name=" " placeholder="forever34@gmail.com" id=" " class="email">
+<input type="submit" value="subscribe" class="btn">
+</form>
+</div>
+</div>
+<div class="credit"> created by <span> Monika Metkari</span> || all rights reserved! </div>
+</section>
+<!-- custom js file link-->
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</html>
